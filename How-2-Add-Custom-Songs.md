@@ -48,7 +48,14 @@ Now your song is playable
 
 [video](https://vimeo.com/952525740)
 
-the rest coming soon
+For Story Mode:
+
+Go to data and select Weeks.json
+
+![image](https://github.com/CamtheKirby/VsDave-Modable/assets/92703353/e0c2b590-c492-40a9-aca4-616d3a653a10)
+
+The song list is an array to add your songs in:
+
 
 
 
