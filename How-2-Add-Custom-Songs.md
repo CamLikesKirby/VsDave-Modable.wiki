@@ -54,7 +54,53 @@ Go to data and select Weeks.json
 
 ![image](https://github.com/CamtheKirby/VsDave-Modable/assets/92703353/e0c2b590-c492-40a9-aca4-616d3a653a10)
 
-The song list is an array to add your songs in:
+The song list is an array to add your songs in
+
+weekname is the description of the week
+
+the banner name is the name of your image banner
+
+https://github.com/CamtheKirby/VsDave-Modable/assets/92703353/40890cfc-42c8-451d-940c-af08a9445b57
+
+You can also add more weeks
+
+
+https://github.com/CamtheKirby/VsDave-Modable/assets/92703353/c9f1aabc-cdb8-4bb4-9f79-ed96a96b2d7d
+
+to make your banner go to images/weekBanners
+
+![image](https://github.com/CamtheKirby/VsDave-Modable/assets/92703353/61be079e-9e35-4fff-a9a3-accb5d610b43)
+
+copy testBanner then rename it to your banner and edit it as you like
+
+![image](https://github.com/CamtheKirby/VsDave-Modable/assets/92703353/56af29ba-0d57-44dd-bc03-53fd38fa7240)
+
+for the week art go to images/storymenu
+
+![image](https://github.com/CamtheKirby/VsDave-Modable/assets/92703353/e4d0dc39-f25f-47c7-885a-6435dce93935)
+
+and edit week6 as you like
+
+if you have more than one week do this:
+
+![image](https://github.com/CamtheKirby/VsDave-Modable/assets/92703353/f8ab3500-f748-414a-81a9-d8dc1d67de90)
+
+just keep adding up the number for each image
+
+if you do all of this correctly you should see something like this:
+
+[video](https://vimeo.com/952945014)
+
+
+
+
+
+
+
+
+
+
+
 
 
 
