@@ -36,7 +36,7 @@ nativelyPlayable is to flip the left and right of the character
 
 flipX flips the character
 
-raphic Size has three options
+Graphic Size has three options
 
 furiosityScale (For small 3d characters)
 
@@ -57,6 +57,41 @@ put your character name in customCharacterList txt file in the data folder
 ![image](https://github.com/CamtheKirby/VsDave-Modable/assets/92703353/3e23919f-ece8-4ebb-98ca-a3ac90966e65)
 
 ![image](https://github.com/CamtheKirby/VsDave-Modable/assets/92703353/243c5fe7-9d1c-478d-aa24-a2ef5bb9b206)
+
+go to the images/icons and put your icons in there make sure it's your character's name
+
+![image](https://github.com/CamtheKirby/VsDave-Modable/assets/92703353/f6a8fb42-bdfc-43f8-a3fb-a1a53aab18b5)
+
+
+go to offset folder
+
+![image](https://github.com/CamtheKirby/VsDave-Modable/assets/92703353/b87b0ba4-b766-41a3-8777-cf829e9fdb48)
+
+copy the example file and rename it to your character name
+
+![image](https://github.com/CamtheKirby/VsDave-Modable/assets/92703353/ad22625c-fc20-4c97-a3a8-36649e1e3809)
+
+![image](https://github.com/CamtheKirby/VsDave-Modable/assets/92703353/3cc00e8b-de43-4486-8f4c-e7dd412dbc90)
+
+make sure the file has all the animNames in it
+
+![image](https://github.com/CamtheKirby/VsDave-Modable/assets/92703353/713ad6ee-4a21-4a07-83b5-63edb8e506f1)
+
+if you said true to the isPlayable and want your character to be a opponent and playable then make another file:
+
+![image](https://github.com/CamtheKirby/VsDave-Modable/assets/92703353/345b7be3-62ff-4ff5-b8c7-c12ea59a5ec9)
+
+now pick any song select your character and it should work
+
+change the offset and the globalOffset if it's off
+
+
+
+
+
+
+
+
 
 
 
