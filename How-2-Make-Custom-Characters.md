@@ -52,6 +52,8 @@ float (Just makes the character float)
 
 3d (Just gives them 3d notes)
 
+cameraPosition (Change the pos of the camera)
+
 put your character name in customCharacterList txt file in the data folder
 
 ![image](https://github.com/CamtheKirby/VsDave-Modable/assets/92703353/3e23919f-ece8-4ebb-98ca-a3ac90966e65)
