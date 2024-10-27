@@ -34,6 +34,8 @@ voidShader: the funny wave effect
 
 showsWhenLowQuality: if it shows when the player has the low quality option on
 
+shade: makes the sprite a certain shade (options: dark, sunset)
+
 when your done making your stage go to the song you want have the stage on and select it
 
 [video](https://streamable.com/bwmpb9)
